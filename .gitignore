@@ -378,3 +378,9 @@ subprojects/Parametric-Indicators/optimize/orb/data/grid1/orb_book_*.csv
 /l2_ledger(3).csv
 /last levels*.zip
 /x.md
+# Caches: not tracked from 2026-12-06 (history kept). On the server they live in
+# Mulham/CACHE/ and these paths are symlinks (see Mulham/tools/storage/README.md).
+# No trailing slash, so the rules also match the symlinks.
+.wsenv/tmp
+subprojects/Parametric-Indicators/optimize/fundamentals/nasdaq_cache
+subprojects/timesfm-fusion/vendor-baseline/.cache
